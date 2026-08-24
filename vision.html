@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; News | Hon. Member MCA</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "error-container": "#ffdad6",
+                            "surface-tint": "#455f8a",
+                            "surface": "#f9f9ff",
+                            "on-secondary-fixed": "#410003",
+                            "tertiary-fixed": "#e0e3e5",
+                            "on-primary": "#ffffff",
+                            "on-primary-fixed-variant": "#2c4771",
+                            "secondary-container": "#e51d29",
+                            "on-background": "#111c2d",
+                            "on-secondary": "#ffffff",
+                            "primary": "#000e24",
+                            "on-error": "#ffffff",
+                            "surface-container-low": "#f0f3ff",
+                            "error": "#ba1a1a",
+                            "surface-container": "#e7eeff",
+                            "primary-container": "#00234b",
+                            "surface-container-highest": "#d8e3fb",
+                            "primary-fixed-dim": "#adc7f8",
+                            "on-tertiary-fixed": "#191c1e",
+                            "on-surface": "#111c2d",
+                            "inverse-primary": "#adc7f8",
+                            "on-secondary-fixed-variant": "#930011",
+                            "on-tertiary-container": "#888b8d",
+                            "surface-container-lowest": "#ffffff",
+                            "on-primary-container": "#718bb9",
+                            "on-error-container": "#93000a",
+                            "surface-container-high": "#dee8ff",
+                            "tertiary": "#0b0e10",
+                            "on-tertiary": "#ffffff",
+                            "inverse-on-surface": "#ecf1ff",
+                            "outline-variant": "#c4c6d0",
+                            "outline": "#74777f",
+                            "secondary": "#bb0019",
+                            "background": "#f9f9ff",
+                            "on-secondary-container": "#fffbff",
+                            "on-tertiary-fixed-variant": "#444749",
+                            "surface-variant": "#d8e3fb",
+                            "on-surface-variant": "#43474e",
+                            "secondary-fixed-dim": "#ffb3ad",
+                            "secondary-fixed": "#ffdad6",
+                            "tertiary-container": "#202426",
+                            "tertiary-fixed-dim": "#c4c7c9",
+                            "surface-bright": "#f9f9ff",
+                            "inverse-surface": "#263143",
+                            "on-primary-fixed": "#001b3d",
+                            "surface-dim": "#cfdaf2",
+                            "primary-fixed": "#d6e3ff"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {
+                            "container-max": "1200px",
+                            "margin-mobile": "16px",
+                            "stack-lg": "32px",
+                            "stack-md": "16px",
+                            "gutter": "24px",
+                            "stack-sm": "8px",
+                            "section-padding": "80px"
+                    },
+                    "fontFamily": {
+                            "headline-md": [
+                                    "Montserrat"
+                            ],
+                            "body-md": [
+                                    "\"Source Serif 4\""
+                            ],
+                            "label-sm": [
+                                    "Inter"
+                            ],
+                            "display-lg": [
+                                    "Montserrat"
+                            ],
+                            "label-bold": [
+                                    "Inter"
+                            ],
+                            "body-lg": [
+                                    "\"Source Serif 4\""
+                            ],
+                            "display-lg-mobile": [
+                                    "Montserrat"
+                            ]
+                    },
+                    "fontSize": {
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "label-sm": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "display-lg": [
+                                    "48px",
+                                    {
+                                            "lineHeight": "56px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "label-bold": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "letterSpacing": "0.05em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "display-lg-mobile": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "fontWeight": "700"
+                                    }
+                            ]
+                    }
+            },
+                },
+            }
+    </script>
+<style>
+        .news-card-hover {
+            transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+        .news-card-hover:hover {
+            box-shadow: 0 4px 12px rgba(0, 14, 36, 0.05);
+            transform: translateY(-2px);
+        }
+    </style>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pt-20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter h-20 bg-surface dark:bg-primary border-b border-outline-variant dark:border-outline flat no shadows max-w-container-max mx-auto left-0 right-0">
+<div class="flex items-center gap-4">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-on-primary">Hon. Member</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-primary-container font-headline-md text-headline-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors text-sm" href="index.html">Home</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-headline-md text-headline-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors text-sm" href="about.html">Manifesto</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-headline-md text-headline-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors text-sm" href="project.html">Projects</a>
+<a class="text-secondary dark:text-secondary-fixed border-b-2 border-secondary dark:border-secondary-fixed pb-1 font-headline-md text-headline-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors text-sm" href="vision.html">News</a>
+<a class="text-on-surface-variant dark:text-on-primary-container font-headline-md text-headline-md hover:text-secondary dark:hover:text-secondary-fixed transition-colors text-sm" href="vision.html#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-secondary-container text-on-error font-label-bold text-label-bold px-6 py-2 rounded scale-95 duration-150 ease-in-out hover:opacity-90 hidden md:block">Join Movement</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto" id="contact">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-8">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-stack-md">Latest Updates &amp; Community News</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Stay informed about our ongoing initiatives, legislative progress, and upcoming community events. We believe in transparent, consistent communication with all constituents.</p>
+</div>
+</div>
+</section>
+<!-- News Bento Grid -->
+<section class="py-stack-lg px-margin-mobile md:px-gutter max-w-container-max mx-auto bg-surface-container-lowest border-y border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Featured News (Large) -->
+<article class="md:col-span-8 bg-surface rounded border border-outline-variant overflow-hidden news-card-hover group">
+<div class="h-64 w-full bg-surface-variant relative" data-alt="A high-quality, professional photograph showing a government official speaking at a modern community town hall meeting. The room is well-lit with bright, clean light-mode aesthetics. Diverse community members are actively listening. The color palette features institutional blues and crisp whites, conveying transparency and trust." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQKw3m2uW-bFJEdGiLcuMWxqbB0JQYyulSV2OtkODT2j_aYWrfFY5XAxW8smQYoC3Wn5_zLmaeAb-JLCT4yh84OAiT9zKFb1skoHBx5mMwZCL6EATybJmFmb1YRXJkQmUu-OA-yvXFiDnpClcZ96XUhyMrDB4QxwffTxTmKNM7JHY3Wm1GWiYpxJCq3VA6cnuTPLvpZm08U-gjmP5qxin8yEJhRSGIn7CW5n2uuS1KGTUm-jLm-32w4w')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 p-6 text-on-primary">
+<span class="font-label-bold text-label-sm bg-secondary px-2 py-1 rounded mb-3 inline-block">PRESS RELEASE</span>
+<h2 class="font-headline-md text-headline-md mb-2 group-hover:text-inverse-primary transition-colors">New Education Fund Act Passes Assembly</h2>
+<p class="font-body-md text-body-md line-clamp-2 text-surface-container-low">A landmark bill focused on rehabilitating primary school infrastructure across all wards has officially been ratified, promising immediate structural improvements to 15 local schools.</p>
+<div class="mt-4 flex items-center gap-2 text-sm text-surface-container-highest font-label-sm">
+<span class="material-symbols-outlined" style="font-size: 16px;">calendar_today</span>
+                                October 24, 2024
+                            </div>
+</div>
+</div>
+</article>
+<!-- Side News 1 -->
+<article class="md:col-span-4 bg-surface rounded border border-outline-variant p-6 flex flex-col justify-between news-card-hover">
+<div>
+<span class="font-label-bold text-label-sm text-surface-tint mb-2 block">COMMUNITY EVENT</span>
+<h3 class="font-headline-md text-lg font-semibold text-primary mb-3">Annual Ward Clean-Up Drive Success</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-3">Over 500 volunteers gathered this weekend to clear local drainage systems in preparation for the upcoming rainy season, demonstrating outstanding community spirit.</p>
+</div>
+<div class="mt-4 flex items-center gap-2 text-surface-tint font-label-sm">
+<span class="material-symbols-outlined" style="font-size: 16px;">calendar_today</span>
+                        October 18, 2024
+                    </div>
+</article>
+<!-- Bottom News Row -->
+<article class="md:col-span-4 bg-surface rounded border border-outline-variant overflow-hidden news-card-hover">
+<img class="w-full h-48 object-cover" data-alt="A close-up, professional shot of hands exchanging documents across a modern desk, symbolizing an agreement or partnership. The lighting is crisp and natural, emphasizing a clean, light-mode corporate aesthetic. Subtle institutional blues in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTyLeJiGbP6mWwMzTmOHI5g02fnnHuNXgXnq6bpb85VmU6n1KivoueEw13z6F5wxw8UsrPhg3shjORWVtXq3m14M_XYnDOpIgrr6cR2gq5MvsL0-JgNxTCJSRUbw19ayiHtsRGD5DGGqF7aGvI-H-kFmiYQLvEHhEtu3JBvmj2c6kGJue2o7T-pXwHrJ2GskjYNOjLQdQJFlwhe8dSLGihVTO3COmjBhl0RxBdPxpwHwHVl0XznhddmQ"/>
+<div class="p-6">
+<span class="font-label-bold text-label-sm text-surface-tint mb-2 block">POLICY UPDATE</span>
+<h3 class="font-headline-md text-lg font-semibold text-primary mb-3">Healthcare Subsidy Expansion</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Details on the newly negotiated healthcare subsidies available for elderly residents starting next month.</p>
+<a class="mt-4 inline-flex items-center gap-1 font-label-bold text-primary hover:text-surface-tint transition-colors" href="project.html">
+                            Read More <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</article>
+<article class="md:col-span-4 bg-surface rounded border border-outline-variant overflow-hidden news-card-hover">
+<img class="w-full h-48 object-cover" data-alt="A wide angle architectural shot of a newly constructed modern local market stall complex. Clean lines, bright daylight, showcasing structured urban development in a community setting. Light-mode aesthetic with muted earth tones and vibrant blue sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWTkZasc0p5NjXcGtx8M0tXBiqK2-PeRXUkA4_AkHuHYtKdjOJu25kMoSwB4ZUy8H-BxyVCGMBwv3QgqKD5u9SWEupC4O6kU3VdSH-Gx-1I5uO7Os4ZRDg8aq_h7f6CV90f2RaB2V9oYjWA3FLG6OFQdlkDcRGlo3wEJACxvWPafXuxn6O0tPkHUG015iPdh_1hnbvfYrW3lXabJD92cTxb8QmLT53RFZXriwrA04GhfpB_Dhq8tzq2A"/>
+<div class="p-6">
+<span class="font-label-bold text-label-sm text-surface-tint mb-2 block">PROJECT SPOTLIGHT</span>
+<h3 class="font-headline-md text-lg font-semibold text-primary mb-3">Market Renovation Phase 1 Complete</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Vendors are moving back into the modernized Central Market stalls featuring improved sanitation and security.</p>
+<a class="mt-4 inline-flex items-center gap-1 font-label-bold text-primary hover:text-surface-tint transition-colors" href="project.html">
+                            Read More <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Volunteer Callout Card -->
+<article class="md:col-span-4 bg-primary text-on-primary rounded border border-primary-container p-8 flex flex-col justify-center items-center text-center news-card-hover">
+<span class="material-symbols-outlined text-4xl text-secondary-fixed mb-4" data-weight="fill">volunteer_activism</span>
+<h3 class="font-headline-md text-headline-md mb-2">Volunteer with Us</h3>
+<p class="font-body-md text-body-md text-primary-fixed-dim mb-6">Be a part of the change. Join our grassroots movement to build a stronger community together.</p>
+<button class="bg-secondary text-on-error font-label-bold text-label-bold px-6 py-3 rounded hover:bg-secondary-container transition-colors w-full">Sign Up Today</button>
+</article>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-4">Get In Touch</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Our office is open to all constituents. Reach out with your concerns, suggestions, or to schedule an appointment with the representative.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Contact Form -->
+<div class="md:col-span-7 bg-surface rounded border border-outline-variant p-6 md:p-8">
+<h3 class="font-headline-md text-headline-md text-primary mb-6 border-b border-outline-variant pb-4">Professional Inquiry</h3>
+<form action="mailto:office@honmember.gov" class="space-y-6" method="POST" enctype="text/plain">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="first_name">First Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded px-4 py-2 font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="first_name" name="first_name" placeholder="Jane" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="last_name">Last Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded px-4 py-2 font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="last_name" name="last_name" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="email">Email Address</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded px-4 py-2 font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow" id="email" name="email" placeholder="jane.doe@example.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="subject">Subject Category</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded px-4 py-2 font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow text-on-surface" id="subject" name="subject">
+<option disabled="" selected="" value="">Select a category...</option>
+<option value="policy">Policy Suggestion</option>
+<option value="infrastructure">Infrastructure Issue</option>
+<option value="meeting">Request a Meeting</option>
+<option value="other">Other Inquiry</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-2" for="message">Your Message</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded px-4 py-2 font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-shadow resize-y" id="message" name="message" placeholder="Detail your inquiry here..." rows="5"></textarea>
+</div>
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-8 py-3 rounded hover:bg-surface-tint transition-colors w-full md:w-auto" type="submit">Submit Inquiry</button>
+</form>
+</div>
+<!-- Contact Info & Map -->
+<div class="md:col-span-5 space-y-gutter">
+<div class="bg-surface rounded border border-outline-variant p-6">
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Office Details</h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-surface-tint">location_on</span>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface">Main Constituency Office</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">100 Civic Center Blvd,<br/>Suite 200,<br/>Capital City, CC 10001</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-surface-tint">phone</span>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface">Phone Line</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">+1 (555) 123-4567<br/><span class="text-sm text-outline">Mon-Fri, 9am - 5pm</span></p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-surface-tint">mail</span>
+<div>
+<h4 class="font-label-bold text-label-bold text-on-surface">Direct Email</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">office@honmember.gov</p>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant">
+<h4 class="font-label-bold text-label-bold text-on-surface mb-4">Official Channels</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-surface-tint hover:text-on-primary transition-colors" href="mailto:office@honmember.gov">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-surface-tint hover:text-on-primary transition-colors" href="vision.html#contact">
+<span class="material-symbols-outlined">forum</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-surface-tint hover:text-on-primary transition-colors" href="vision.html#contact">
+<span class="material-symbols-outlined">rss_feed</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="bg-surface-container-low rounded border border-outline-variant h-64 overflow-hidden relative">
+<!-- Placeholder for actual map integration -->
+<div class="absolute inset-0 flex items-center justify-center flex-col text-surface-tint" data-location="Capital City">
+<span class="material-symbols-outlined text-4xl mb-2">map</span>
+<span class="font-label-bold text-label-sm">Map View Available in Production</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding px-gutter flex flex-col md:flex-row justify-between items-start gap-stack-lg bg-tertiary dark:bg-tertiary-container text-on-tertiary dark:text-on-tertiary-container flat no shadows max-w-container-max mx-auto">
+<div class="flex flex-col gap-4">
+<span class="text-headline-md font-headline-md text-on-tertiary font-bold">Hon. Member</span>
+<p class="font-body-md text-body-md text-tertiary-fixed-dim max-w-md">Dedicated to transparent governance, sustainable infrastructure, and empowering every community member.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<div class="flex flex-col gap-3">
+<span class="font-label-bold text-label-bold text-secondary-fixed">Resources</span>
+<a class="font-body-md text-body-md font-label-bold text-label-bold text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="vision.html#contact">Privacy Policy</a>
+<a class="font-body-md text-body-md font-label-bold text-label-bold text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="vision.html#contact">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="font-label-bold text-label-bold text-secondary-fixed">Get Involved</span>
+<a class="font-body-md text-body-md font-label-bold text-label-bold text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity" href="vision.html#contact">Volunteer</a>
+<a class="font-body-md text-body-md font-label-bold text-label-bold text-tertiary-fixed-dim hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 transition-opacity text-secondary-fixed font-bold" href="vision.html#contact">Donate</a>
+</div>
+</div>
+<div class="w-full md:w-auto mt-8 md:mt-0 pt-8 md:pt-0 border-t border-on-tertiary-container md:border-t-0 text-left md:text-right">
+<p class="font-body-md text-body-md text-tertiary-fixed-dim text-sm">© 2024 Office of the MCA. All rights reserved. Built for the Community.</p>
+</div>
+</footer>
+<script src="site.js"></script>
+</body></html>
